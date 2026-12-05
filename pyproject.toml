@@ -33,7 +33,7 @@ Issues = "https://github.com/qqfunc/objctypes/issues"
 [dependency-groups]
 check = [
   "editorconfig-checker==3.11.1",
-  "ruff==0.15.22",
+  "ruff==0.17.6",
   "ty==1.2.0",
   "types-setuptools==84.2.0.20261204",
   "typos==1.53.0",
