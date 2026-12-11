@@ -38,7 +38,7 @@ check = [
   "types-setuptools==84.2.0.20261204",
   "typos==1.53.0",
 ]
-tests = ["pytest==9.2.0", "pytest-xdist==3.8.0"]
+tests = ["pytest==9.2.0", "pytest-xdist==3.9.0"]
 docs = [
   "furo==2025.12.19",
   "packaging==26.4",
